@@ -10,6 +10,7 @@ venv/
 # Raw or large data
 data/raw/
 *.csv
+!data/sample_matches.csv
 *.xlsx
 *.json
 
